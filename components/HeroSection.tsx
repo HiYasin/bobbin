@@ -41,7 +41,7 @@ export default function HeroSection() {
         </p>
 
         {/* CTA Buttons */}
-        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        {/* <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <Button className="bg-gradient-to-r from-yellow-400 to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold px-8 py-6 text-lg rounded-full shadow-2xl transform hover:scale-105 transition-all duration-300 hover:shadow-yellow-500/25 group">
             Shop Now
             <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform duration-300" size={20} />
@@ -52,15 +52,15 @@ export default function HeroSection() {
           >
             View Collection
           </Button>
-        </div>
+        </div> */}
 
         {/* Stats */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-20 max-w-4xl mx-auto">
           {[
             { number: '10K+', label: 'Happy Customers' },
-            { number: '500+', label: 'Premium Products' },
-            { number: '50+', label: 'Countries Served' },
-            { number: '15', label: 'Years Experience' },
+            { number: '10+', label: 'Premium Products' },
+            { number: '2+', label: 'Countries Served' },
+            { number: '6+', label: 'Years Experience' },
           ].map((stat, index) => (
             <div key={index} className="text-center">
               <div className="text-2xl md:text-3xl font-bold text-yellow-400 mb-2">

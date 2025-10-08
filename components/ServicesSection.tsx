@@ -1,6 +1,7 @@
 'use client';
 
 import { Shirt, Scissors, Sparkles, ShoppingBag } from 'lucide-react';
+import Link from 'next/link';
 
 export default function ServicesSection() {
   const services = [
@@ -108,7 +109,9 @@ export default function ServicesSection() {
               Experience the BOBBIN APPARELS difference. Contact us today to schedule your personal consultation.
             </p>
             <button className="bg-gradient-to-r from-yellow-400 to-yellow-600 hover:from-yellow-500 hover:to-yellow-700 text-black font-semibold px-8 py-3 rounded-full transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-yellow-500/25">
-              Book Consultation
+              <Link href="https://wa.me/+8801516764570">
+                Book Consultation
+              </Link>
             </button>
           </div>
         </div>
