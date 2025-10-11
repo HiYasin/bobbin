@@ -2,6 +2,11 @@
 
 import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
+// import logoText from '@/assets/logo-text.jpg'
+// import logoImage from '@/assets/logo-image.jpg'
+import logo from '@/assets/logo.png'
+import Image from 'next/image';
+
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -40,13 +45,16 @@ export default function Navbar() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
+        <div className="flex justify-between items-center h-16 md:h-20 lg:h-24">
           {/* Logo */}
           <div className="text-2xl font-bold">
-            <span className="bg-gradient-to-r from-yellow-400 to-yellow-600 bg-clip-text text-transparent">
+            {/* <span className="bg-gradient-to-r from-yellow-400 to-yellow-600 bg-clip-text text-transparent">
               BOBBIN
             </span>
-            <span className="text-white ml-1">APPARELS</span>
+            <span className="text-white ml-1">APPARELS</span> */}
+            <Image src={logo} alt="Logo" className="h-16 md:h-20 lg:h-24 w-auto inline-block" />
+            {/* <Image src={logoText} alt="Logo Text" className="h-32 w-auto inline-block ml-2" /> */}
+            {/* <Image src={logoImage} alt="Logo Image" className="h-16 md:h-20 lg:h-24 w-auto inline-block ml-2" /> */}
           </div>
 
           {/* Desktop Navigation */}
